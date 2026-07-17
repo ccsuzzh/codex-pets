@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "pets": [
+    {
+      "id": "yinyue",
+      "displayName": "银月",
+      "path": "pets/yinyue",
+      "preview": "pets/yinyue/preview.png"
+    }
+  ]
+}
